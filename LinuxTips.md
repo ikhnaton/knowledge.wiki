@@ -1,5 +1,5 @@
-[Configuring sudo](sudo) <br/>
-[Installing Chrome](chrome)
+[Configuring sudo](#sudo) <br/>
+[Installing Chrome](#chrome)
 
 <a name="sudo" />
 ### 'sudo -i' without password
