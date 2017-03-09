@@ -24,7 +24,7 @@ enabled=1
 gpgcheck=1
 gpgkey=https://dl.google.com/linux/linux_signing_key.pub
 ~~~~
-1. create the file /etc/yum.repos.d/google-x86_64.repo 
+2. create the file /etc/yum.repos.d/google-x86_64.repo 
 ~~~~
 [google64]
 name=Google - x86_64
@@ -33,4 +33,4 @@ enabled=1
 gpgcheck=1
 gpgkey=https://dl-ssl.google.com/linux/linux_signing_key.pub
 ~~~~
-1. install chrome: `yum install google-chrome-stable`
+3. install chrome: `yum install google-chrome-stable`
