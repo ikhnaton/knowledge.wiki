@@ -1,3 +1,7 @@
+### api documentation
+
+http://www.protractortest.org/#/api
+
 ### npm local install and usage
 
 In a terminal window:
