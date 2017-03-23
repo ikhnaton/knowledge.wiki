@@ -1,2 +1,2 @@
-Welcome to the knowledge wiki!
+Welcome to Niall's knowledge wiki!
 
