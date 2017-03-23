@@ -1,5 +1,7 @@
 [Home](Home)
 
+[Photos/Clipart](PhotoShop)
+
 [Testing Tips](TestingTips)
 
 > [Protractor](Protractor)
