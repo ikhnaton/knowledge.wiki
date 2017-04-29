@@ -7,9 +7,9 @@
 - [freedigitalphotos](http://www.freedigitalphotos.net/)
 - [freerangestock](http://freerangestock.com/)
 - [morguefile](http://www.morguefile.com/)
-- [PixaBay](pixabay.com)
-- [Pexels](pexels.com)
-- [Unsplash](unsplash.com)
+- [PixaBay](http://pixabay.com)
+- [Pexels](http://pexels.com)
+- [Unsplash](http://unsplash.com)
 
 Wiki-Commons is another good source for free photos:
 http://commons.wikimedia.org/wiki/Main_Page
