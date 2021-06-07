@@ -10,6 +10,7 @@
 - [PixaBay](http://pixabay.com)
 - [Pexels](http://pexels.com)
 - [Unsplash](http://unsplash.com)
+- [The Gender Spectrum Collection](https://genderphotos.vice.com/)
 
 Wiki-Commons is another good source for free photos:
 http://commons.wikimedia.org/wiki/Main_Page
